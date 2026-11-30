@@ -39,4 +39,4 @@ I am a Computer Vision Developer & Systems Engineer with a strong background in 
 
 
  ### 📫 Connect with me
-[LinkedIn](linkedin.com/in/mahdi-khani-7784bb202)
+[LinkedIn](https://www.linkedin.com/in/mahdi-khani-7784bb202)
